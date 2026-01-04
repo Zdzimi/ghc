@@ -1,0 +1,10 @@
+[
+  {
+    "name": "example-repo",
+    "fork": false,
+    "owner": {
+      "login": "example-login"
+    },
+    "branches": []
+  }
+]
